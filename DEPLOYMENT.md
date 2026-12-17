@@ -34,13 +34,13 @@ Simply double-click:
 git push -u origin main
 ```
 Your entire code, frontend build, database, and configurations will be uploaded to:
-`https://github.com/BhumikaSR9/prepsense-ai`
+`https://github.com/JohnSR9/prepsense-ai`
 
 #### Step 3: Deploy on Render in 2 Minutes
 1. Go to **[https://dashboard.render.com](https://dashboard.render.com)** and sign in with GitHub.
 2. Click **New +** (top right) ➔ **Web Service**.
-3. Select your repository: **`BhumikaSR9/prepsense-ai`**.
-4. Render automatically reads our [`render.yaml`](file:///c:/Users/Bhumika/OneDrive/Desktop/python%20project/render.yaml) configuration:
+3. Select your repository: **`JohnSR9/prepsense-ai`**.
+4. Render automatically reads our [`render.yaml`](file:///c:/Users/John/OneDrive/Desktop/python%20project/render.yaml) configuration:
    - **Name:** `prepsense-ai`
    - **Runtime:** `Python 3`
    - **Build Command:** `pip install -r requirements.txt`
@@ -58,9 +58,9 @@ Render will build the app and give you a public URL like:
 
 ### Option C: 1-Click Deploy on Railway.app (Instant Docker)
 
-Railway automatically detects our [`Dockerfile`](file:///c:/Users/Bhumika/OneDrive/Desktop/python%20project/Dockerfile):
+Railway automatically detects our [`Dockerfile`](file:///c:/Users/John/OneDrive/Desktop/python%20project/Dockerfile):
 1. Sign in to **[Railway.app](https://railway.app)** with GitHub.
-2. Click **New Project** ➔ **Deploy from GitHub repo** ➔ Select `BhumikaSR9/prepsense-ai`.
+2. Click **New Project** ➔ **Deploy from GitHub repo** ➔ Select `JohnSR9/prepsense-ai`.
 3. In Railway settings, add variable: `GEMINI_API_KEY`.
 4. Under **Networking**, click **Generate Public Domain**.
 5. Your live app is ready at: `https://prepsense-ai.up.railway.app`!

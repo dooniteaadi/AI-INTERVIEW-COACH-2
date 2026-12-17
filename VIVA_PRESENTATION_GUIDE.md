@@ -2,7 +2,7 @@
 
 **Project Title:** PrepSense AI: Autonomous Multi-Modal AI Interview & Placement Intelligence Engine  
 **Target Evaluation:** 100/100 Marks (University Examination / Final Project Viva)  
-**Author:** Bhumika (Student Candidate)
+**Author:** John (Student Candidate)
 
 ---
 

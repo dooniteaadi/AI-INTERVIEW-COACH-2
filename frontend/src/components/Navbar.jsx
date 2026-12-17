@@ -64,7 +64,7 @@ function Navbar({ darkMode, setDarkMode }) {
     setLoading(true)
     try {
       const res = await axios.post(`${API_BASE}/auth/login`, {
-        username_or_email: 'bhumika@example.com',
+        username_or_email: 'john@example.com',
         password: 'demo123'
       })
       localStorage.setItem('prepsense_user', JSON.stringify(res.data.user))
@@ -74,8 +74,8 @@ function Navbar({ darkMode, setDarkMode }) {
       // Offline fallback demo user
       const demoUser = {
         id: 1,
-        full_name: 'Bhumika (Demo Account)',
-        email: 'bhumika@example.com',
+        full_name: 'John (Demo Account)',
+        email: 'john@example.com',
         college: 'Computer Science & Engineering',
         target_role: 'Machine Learning Engineer',
         experience_level: 'Intermediate'
@@ -234,7 +234,7 @@ function Navbar({ darkMode, setDarkMode }) {
                     <input
                       type="text"
                       required
-                      placeholder="e.g. Bhumika Sharma"
+                      placeholder="e.g. John Sharma"
                       value={formData.full_name}
                       onChange={(e) => setFormData({ ...formData, full_name: e.target.value })}
                       className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white text-sm focus:ring-2 focus:ring-primary-500 outline-none"

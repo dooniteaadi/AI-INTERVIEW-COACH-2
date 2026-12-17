@@ -127,10 +127,10 @@ def init_db():
         INSERT INTO users (username, email, password_hash, full_name, college, target_role, experience_level, skills)
         VALUES (?, ?, ?, ?, ?, ?, ?, ?)
         """, (
-            "bhumika",
-            "bhumika@example.com",
+            "john",
+            "john@example.com",
             hash_password("demo123"),
-            "Bhumika (Demo Account)",
+            "John (Demo Account)",
             "Computer Science & Engineering",
             "Python / Machine Learning Engineer",
             "Intermediate",

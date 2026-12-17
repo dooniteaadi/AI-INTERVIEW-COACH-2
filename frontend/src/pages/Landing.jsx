@@ -581,7 +581,7 @@ function Landing({ darkMode, setDarkMode }) {
                   <input
                     type="text"
                     required
-                    placeholder="e.g. Bhumika Sharma"
+                    placeholder="e.g. John Sharma"
                     value={reviewForm.name}
                     onChange={(e) => setReviewForm({ ...reviewForm, name: e.target.value })}
                     className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white text-xs outline-none focus:ring-2 focus:ring-primary-500"
